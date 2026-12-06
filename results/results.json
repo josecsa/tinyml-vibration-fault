@@ -1,0 +1,270 @@
+{
+  "dataset": {
+    "windows": 9346,
+    "per_class": [
+      824,
+      946,
+      947,
+      947,
+      948,
+      944,
+      946,
+      949,
+      946,
+      949
+    ]
+  },
+  "protocols": [
+    {
+      "protocol": "Same loads, time split (80/20 per recording)",
+      "train_windows": 7453,
+      "test_windows": 1853,
+      "float_mean": 1.0,
+      "float_std": 0.0,
+      "int8_mean": 1.0,
+      "int8_std": 0.0,
+      "int8_aug_mean": 1.0,
+      "int8_aug_std": 0.0
+    },
+    {
+      "protocol": "Unseen load: train on the other loads, test 0 hp",
+      "train_windows": 7098,
+      "test_windows": 2248,
+      "float_mean": 0.9661921708185054,
+      "float_std": 0.008814865923903814,
+      "int8_mean": 0.9655990510083038,
+      "int8_std": 0.008481820667897454,
+      "int8_aug_mean": 0.9845788849347569,
+      "int8_aug_std": 0.005292576600704241
+    },
+    {
+      "protocol": "Unseen load: train on the other loads, test 1 hp",
+      "train_windows": 6981,
+      "test_windows": 2365,
+      "float_mean": 1.0,
+      "float_std": 0.0,
+      "int8_mean": 1.0,
+      "int8_std": 0.0,
+      "int8_aug_mean": 0.9994362226920366,
+      "int8_aug_std": 0.0007973015150799571
+    },
+    {
+      "protocol": "Unseen load: train on the other loads, test 2 hp",
+      "train_windows": 6983,
+      "test_windows": 2363,
+      "float_mean": 1.0,
+      "float_std": 0.0,
+      "int8_mean": 1.0,
+      "int8_std": 0.0,
+      "int8_aug_mean": 1.0,
+      "int8_aug_std": 0.0
+    },
+    {
+      "protocol": "Unseen load: train on the other loads, test 3 hp",
+      "train_windows": 6976,
+      "test_windows": 2370,
+      "float_mean": 0.9995780590717299,
+      "float_std": 0.00034451332528594706,
+      "int8_mean": 0.9995780590717299,
+      "int8_std": 0.00034451332528594706,
+      "int8_aug_mean": 0.99971870604782,
+      "int8_aug_std": 0.0003978097221865093
+    },
+    {
+      "protocol": "One load only: train 0 hp, test 1 to 3 hp",
+      "train_windows": 2248,
+      "test_windows": 7098,
+      "float_mean": 0.9590025359256128,
+      "float_std": 0.0033160333321893224,
+      "int8_mean": 0.9581102658025736,
+      "int8_std": 0.0026640095057167213,
+      "int8_aug_mean": 0.9652484267868884,
+      "int8_aug_std": 0.01244809815570892
+    }
+  ],
+  "noise": [
+    {
+      "snr_db": null,
+      "int8_baseline": 0.99915611814346,
+      "float_augmented": 0.9995780590717299,
+      "int8_augmented": 0.99915611814346
+    },
+    {
+      "snr_db": 20,
+      "int8_baseline": 0.46624472573839665,
+      "float_augmented": 0.99915611814346,
+      "int8_augmented": 0.99915611814346
+    },
+    {
+      "snr_db": 10,
+      "int8_baseline": 0.2687763713080169,
+      "float_augmented": 0.9966244725738397,
+      "int8_augmented": 0.9962025316455696
+    },
+    {
+      "snr_db": 5,
+      "int8_baseline": 0.19957805907172996,
+      "float_augmented": 0.9856540084388186,
+      "int8_augmented": 0.9852320675105485
+    },
+    {
+      "snr_db": 0,
+      "int8_baseline": 0.19367088607594937,
+      "float_augmented": 0.9443037974683545,
+      "int8_augmented": 0.9434599156118143
+    }
+  ],
+  "confusion_int8_load3": [
+    [
+      236,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      236,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      237,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      237,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      239,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      236,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      237,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      238,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      235,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      237
+    ]
+  ],
+  "classes": [
+    "normal",
+    "ball_007",
+    "ball_014",
+    "ball_021",
+    "inner_007",
+    "inner_014",
+    "inner_021",
+    "outer_007",
+    "outer_014",
+    "outer_021"
+  ],
+  "model": {
+    "layers": [
+      [
+        64,
+        32
+      ],
+      [
+        32,
+        16
+      ],
+      [
+        16,
+        10
+      ]
+    ],
+    "params": 2778,
+    "weights_int8": 2720,
+    "bias_and_requant": 522
+  }
+}

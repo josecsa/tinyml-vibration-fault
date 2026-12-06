@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  14533	     88	  12848	  27469	   6b4d	firmware/stm32f4/build/vibfault.elf
